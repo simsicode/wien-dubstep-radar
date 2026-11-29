@@ -1,13 +1,8 @@
 # Wien Dubstep Radar
 
-Stand: 2026-11-28T07:11:21.782563+00:00
+Stand: 2026-11-29T07:11:14.007280+00:00
 
-## Bestätigte Dubstep-Events (5)
-
-- [DUBSTEP] 2026-11-28 — **CitrusCue presents COIDO & Wingz** @ Club Lucia
-  Lineup: COIDO, yarx
-  https://ra.co/events/2575308
-  Grund: RA-Genre-Tag des Events: Dubstep; Artist 'COIDO' hat 1x Dubstep in bisherigen RA-Gigs; Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
+## Bestätigte Dubstep-Events (4)
 
 - [DUBSTEP] 2026-12-04 — **Basstrace 067 with NINA (UK), Montaha & Sequent** @ FLUCC
   Lineup: Sequent, Nadin, Nobody-Basstrace
@@ -29,7 +24,7 @@ Stand: 2026-11-28T07:11:21.782563+00:00
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (17)
+## Bass-nahe Events, nicht eindeutig Dubstep (15)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -76,17 +71,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2585650
   Grund: RA-Genre-Tag(s) des Events bass-nah: Footwork
 
-### Breakbeat (5)
-
-- [Breakbeat] 2026-11-28 — **Patches** @ Tagada
-  Lineup: Philo_, Meander (1), dj ayran, Tursa
-  https://ra.co/events/2575843
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
-
-- [Breakbeat] 2026-11-28 — **SWEAT** @ Rhiz
-  Lineup: (kein Lineup gelistet)
-  https://ra.co/events/2588619
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
+### Breakbeat (3)
 
 - [Breakbeat] 2026-12-05 — **Noche d'Amore - A Dance Romance** @ Funkhaus Wien
   Lineup: (kein Lineup gelistet)
