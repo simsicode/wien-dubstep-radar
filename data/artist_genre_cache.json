@@ -142,6 +142,17 @@
     ],
     "name": "Massimiliano Pagliara"
   },
+  "103700": {
+    "fetched_at": 1796022695,
+    "genres": [
+      "House",
+      "Club",
+      "House",
+      "Garage",
+      "Techno"
+    ],
+    "name": "Supergloss"
+  },
   "103719": {
     "fetched_at": 1792825894,
     "genres": [
@@ -1630,6 +1641,11 @@
       "Techno"
     ],
     "name": "Max Wagner"
+  },
+  "140828": {
+    "fetched_at": 1796022695,
+    "genres": [],
+    "name": "GOLDI (AT)"
   },
   "141455": {
     "fetched_at": 1792480491,
@@ -4106,6 +4122,14 @@
     ],
     "name": "Ethane"
   },
+  "45749": {
+    "fetched_at": 1796022694,
+    "genres": [
+      "Techno",
+      "House"
+    ],
+    "name": "NHOAH"
+  },
   "46335": {
     "fetched_at": 1791222702,
     "genres": [
@@ -4828,6 +4852,14 @@
     "genres": [],
     "name": "Sami"
   },
+  "90268": {
+    "fetched_at": 1796022694,
+    "genres": [
+      "Techno",
+      "House"
+    ],
+    "name": "Yanther"
+  },
   "90691": {
     "fetched_at": 1791443930,
     "genres": [
@@ -4861,6 +4893,19 @@
       "Tech House"
     ],
     "name": "Sam Gittis"
+  },
+  "93149": {
+    "fetched_at": 1796022695,
+    "genres": [
+      "Techno",
+      "Techno",
+      "Electro",
+      "Techno",
+      "Techno",
+      "Techno",
+      "House"
+    ],
+    "name": "DJ Hyperdrive"
   },
   "93292": {
     "fetched_at": 1791222701,
@@ -4926,6 +4971,18 @@
       "Disco"
     ],
     "name": "Lars Eidinger"
+  },
+  "95413": {
+    "fetched_at": 1796022696,
+    "genres": [
+      "Techno",
+      "Techno",
+      "Trance",
+      "Techno",
+      "Techno",
+      "Techno"
+    ],
+    "name": "Charlie Sparks"
   },
   "95613": {
     "fetched_at": 1792048486,

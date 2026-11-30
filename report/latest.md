@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-11-29T07:11:14.007280+00:00
+Stand: 2026-11-30T07:11:36.381945+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -24,7 +24,7 @@ Stand: 2026-11-29T07:11:14.007280+00:00
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (15)
+## Bass-nahe Events, nicht eindeutig Dubstep (16)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -52,7 +52,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2593482
   Grund: RA-Genre-Tag(s) des Events bass-nah: Dub
 
-### Garage (2)
+### Garage (3)
 
 - [Garage (via Lineup)] 2026-12-07 — **GLITCH presents Stef Davidse** @ The Loft
   Lineup: Stef Davidse
@@ -63,6 +63,11 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   Lineup: Benwal
   https://ra.co/events/2594287
   Grund: Artist 'Benwal' bass-nahe Historie: Garage
+
+- [Garage (via Lineup)] 2027-01-29 — **MAHLWERK: Supergloss & DJ Hyperdrive** @ Grelle Forelle
+  Lineup: Supergloss, DJ Hyperdrive, maro, Max Wagner, GOLDI (AT), Kat Ze, Crystal O, Joey (2), DJ Wolle, YØNDER
+  https://ra.co/events/2579815
+  Grund: Artist 'Supergloss' bass-nahe Historie: Garage
 
 ### Footwork (1)
 
