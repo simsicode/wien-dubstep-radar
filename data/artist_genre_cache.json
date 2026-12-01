@@ -18,6 +18,14 @@
     "genres": [],
     "name": "Lucia Kagramanyan"
   },
+  "101713": {
+    "fetched_at": 1796109069,
+    "genres": [
+      "Techno",
+      "Pop"
+    ],
+    "name": "Violetta (1)"
+  },
   "101742": {
     "fetched_at": 1792394312,
     "genres": [
@@ -2445,6 +2453,14 @@
     ],
     "name": "Milla Piso"
   },
+  "155614": {
+    "fetched_at": 1796109067,
+    "genres": [
+      "Progressive House",
+      "Tech House"
+    ],
+    "name": "grey.ish"
+  },
   "155834": {
     "fetched_at": 1791222730,
     "genres": [
@@ -3581,6 +3597,14 @@
     "genres": [],
     "name": "Anna Soto"
   },
+  "188341": {
+    "fetched_at": 1796109067,
+    "genres": [
+      "Disco",
+      "Funk / Soul"
+    ],
+    "name": "Aleksandra Marr"
+  },
   "188881": {
     "fetched_at": 1791530520,
     "genres": [
@@ -3692,6 +3716,14 @@
       "Industrial"
     ],
     "name": "Ben Parker 030"
+  },
+  "192628": {
+    "fetched_at": 1796109068,
+    "genres": [
+      "Techno",
+      "House"
+    ],
+    "name": "DIM T."
   },
   "19387": {
     "fetched_at": 1794726690,
@@ -4222,6 +4254,23 @@
     ],
     "name": "The Wash"
   },
+  "51439": {
+    "fetched_at": 1796109068,
+    "genres": [
+      "Techno",
+      "Techno",
+      "Techno",
+      "Pop",
+      "Techno",
+      "Minimal Techno",
+      "Techno",
+      "House",
+      "Techno",
+      "Techno",
+      "Techno"
+    ],
+    "name": "Temudo"
+  },
   "52470": {
     "fetched_at": 1791222708,
     "genres": [
@@ -4487,6 +4536,14 @@
     ],
     "name": "Maximilian Foit"
   },
+  "66596": {
+    "fetched_at": 1796109067,
+    "genres": [
+      "Disco",
+      "Funk / Soul"
+    ],
+    "name": "Davide D'Amico"
+  },
   "66829": {
     "fetched_at": 1791616323,
     "genres": [
@@ -4711,6 +4768,14 @@
       "House"
     ],
     "name": "Georgia Bird"
+  },
+  "81432": {
+    "fetched_at": 1796109066,
+    "genres": [
+      "Progressive House",
+      "Tech House"
+    ],
+    "name": "Memet Acuma"
   },
   "82540": {
     "fetched_at": 1794208876,

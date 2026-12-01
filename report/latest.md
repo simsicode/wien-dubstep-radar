@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-11-30T07:11:36.381945+00:00
+Stand: 2026-12-01T07:11:09.409921+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -24,15 +24,20 @@ Stand: 2026-11-30T07:11:36.381945+00:00
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (16)
+## Bass-nahe Events, nicht eindeutig Dubstep (18)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (2)
+### Drum & Bass (3)
 
 - [Drum & Bass] 2026-12-05 — **KRAMPUS BEATS** @ Loop
   Lineup: (kein Lineup gelistet)
   https://ra.co/events/2586162
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
+
+- [Drum & Bass] 2026-12-19 — **Drumworks presents Geostatic (Transparent Audio - AT)** @ Club Lucia
+  Lineup: (kein Lineup gelistet)
+  https://ra.co/events/2596803
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
 - [Drum & Bass] 2027-01-16 — **Contrast presents: The Return Of Noisia** @ Grelle Forelle
@@ -52,7 +57,12 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2593482
   Grund: RA-Genre-Tag(s) des Events bass-nah: Dub
 
-### Garage (3)
+### Garage (4)
+
+- [Garage] 2026-12-04 — **ACID LAMBADA x OFF THE GRID *Pre-Xmas Special*** @ Tagada
+  Lineup: Peletronic
+  https://ra.co/events/2596867
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Garage
 
 - [Garage (via Lineup)] 2026-12-07 — **GLITCH presents Stef Davidse** @ The Loft
   Lineup: Stef Davidse
