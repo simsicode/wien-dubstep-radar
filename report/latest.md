@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-01T07:11:09.409921+00:00
+Stand: 2026-12-02T07:11:22.016522+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -24,7 +24,7 @@ Stand: 2026-12-01T07:11:09.409921+00:00
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (18)
+## Bass-nahe Events, nicht eindeutig Dubstep (19)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -86,7 +86,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2585650
   Grund: RA-Genre-Tag(s) des Events bass-nah: Footwork
 
-### Breakbeat (3)
+### Breakbeat (4)
 
 - [Breakbeat] 2026-12-05 — **Noche d'Amore - A Dance Romance** @ Funkhaus Wien
   Lineup: (kein Lineup gelistet)
@@ -102,6 +102,11 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   Lineup: Fafi Abdel Nour
   https://ra.co/events/2578113
   Grund: Artist 'Fafi Abdel Nour' bass-nahe Historie: Breakbeat
+
+- [Breakbeat] 2026-12-12 — **4girls1deck x Lucia Fest** @ Club Lucia
+  Lineup: (kein Lineup gelistet)
+  https://ra.co/events/2598089
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
 ### Bass (5)
 
