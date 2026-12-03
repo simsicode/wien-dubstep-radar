@@ -1,18 +1,13 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-02T07:11:22.016522+00:00
+Stand: 2026-12-03T07:11:43.813891+00:00
 
-## Bestätigte Dubstep-Events (4)
+## Bestätigte Dubstep-Events (3)
 
 - [DUBSTEP] 2026-12-04 — **Basstrace 067 with NINA (UK), Montaha & Sequent** @ FLUCC
   Lineup: Sequent, Nadin, Nobody-Basstrace
   https://ra.co/events/2593941
   Grund: RA-Genre-Tag des Events: Dubstep; Artist 'Sequent' hat 1x Dubstep in bisherigen RA-Gigs; Artist 'Nadin' hat 1x Dubstep in bisherigen RA-Gigs; Artist 'Nobody-Basstrace' hat 1x Dubstep in bisherigen RA-Gigs
-
-- [DUBSTEP] 2026-12-04 — **Let It Roll Tour Vienna** @ Club Exil
-  Lineup: Delta Heavy, Mozey, Black Sun Empire, Mandidextrous
-  https://ra.co/events/2589983
-  Grund: Artist 'Delta Heavy' hat 1x Dubstep in bisherigen RA-Gigs; Artist 'Mandidextrous' hat 1x Dubstep in bisherigen RA-Gigs
 
 - [DUBSTEP] 2026-12-07 — **BASST SCHO presents Dru** @ Loop
   Lineup: IDENMIND, Rudolfode, Sequent
@@ -24,11 +19,16 @@ Stand: 2026-12-02T07:11:22.016522+00:00
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (19)
+## Bass-nahe Events, nicht eindeutig Dubstep (20)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (3)
+### Drum & Bass (4)
+
+- [Drum & Bass] 2026-12-04 — **Let It Roll Tour Vienna** @ Club Exil
+  Lineup: Shifty
+  https://ra.co/events/2589983
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
 - [Drum & Bass] 2026-12-05 — **KRAMPUS BEATS** @ Loop
   Lineup: (kein Lineup gelistet)
