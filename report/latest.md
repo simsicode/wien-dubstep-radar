@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-03T07:11:43.813891+00:00
+Stand: 2026-12-04T07:10:48.678465+00:00
 
 ## Bestätigte Dubstep-Events (3)
 
@@ -19,11 +19,11 @@ Stand: 2026-12-03T07:11:43.813891+00:00
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (20)
+## Bass-nahe Events, nicht eindeutig Dubstep (22)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (4)
+### Drum & Bass (5)
 
 - [Drum & Bass] 2026-12-04 — **Let It Roll Tour Vienna** @ Club Exil
   Lineup: Shifty
@@ -33,6 +33,11 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 - [Drum & Bass] 2026-12-05 — **KRAMPUS BEATS** @ Loop
   Lineup: (kein Lineup gelistet)
   https://ra.co/events/2586162
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
+
+- [Drum & Bass] 2026-12-11 — **DYSTØPIA RAVE** @ Das Werk
+  Lineup: (kein Lineup gelistet)
+  https://ra.co/events/2600799
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
 - [Drum & Bass] 2026-12-19 — **Drumworks presents Geostatic (Transparent Audio - AT)** @ Club Lucia
@@ -108,7 +113,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2598089
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
-### Bass (5)
+### Bass (6)
 
 - [Bass (via Lineup)] 2026-12-04 — **Bravo invites Dancekowski** @ Funkhaus Wien
   Lineup: André Dancekowski, Tanja Turner, Felix Wolfs
@@ -129,6 +134,11 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   Lineup: LUZZT, BLUDHOUND
   https://ra.co/events/2586156
   Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
+
+- [Bass (via Lineup)] 2026-12-18 — **Acidic Juice x NOTYOURORDINARY - Live** @ Kramladen
+  Lineup: Acidic Juice
+  https://ra.co/events/2575633
+  Grund: Artist 'Acidic Juice' bass-nahe Historie: Bass
 
 - [Bass] 2026-12-19 — **sama recordings pres. s c h w e b e n** @ Celeste
   Lineup: Ambient Animal, Tanja Turner
