@@ -1,13 +1,8 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-04T07:10:48.678465+00:00
+Stand: 2026-12-05T07:10:57.455305+00:00
 
-## Bestätigte Dubstep-Events (3)
-
-- [DUBSTEP] 2026-12-04 — **Basstrace 067 with NINA (UK), Montaha & Sequent** @ FLUCC
-  Lineup: Sequent, Nadin, Nobody-Basstrace
-  https://ra.co/events/2593941
-  Grund: RA-Genre-Tag des Events: Dubstep; Artist 'Sequent' hat 1x Dubstep in bisherigen RA-Gigs; Artist 'Nadin' hat 1x Dubstep in bisherigen RA-Gigs; Artist 'Nobody-Basstrace' hat 1x Dubstep in bisherigen RA-Gigs
+## Bestätigte Dubstep-Events (2)
 
 - [DUBSTEP] 2026-12-07 — **BASST SCHO presents Dru** @ Loop
   Lineup: IDENMIND, Rudolfode, Sequent
@@ -19,16 +14,11 @@ Stand: 2026-12-04T07:10:48.678465+00:00
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (22)
+## Bass-nahe Events, nicht eindeutig Dubstep (19)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (5)
-
-- [Drum & Bass] 2026-12-04 — **Let It Roll Tour Vienna** @ Club Exil
-  Lineup: Shifty
-  https://ra.co/events/2589983
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
+### Drum & Bass (4)
 
 - [Drum & Bass] 2026-12-05 — **KRAMPUS BEATS** @ Loop
   Lineup: (kein Lineup gelistet)
@@ -62,12 +52,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2593482
   Grund: RA-Genre-Tag(s) des Events bass-nah: Dub
 
-### Garage (4)
-
-- [Garage] 2026-12-04 — **ACID LAMBADA x OFF THE GRID *Pre-Xmas Special*** @ Tagada
-  Lineup: Peletronic
-  https://ra.co/events/2596867
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Garage
+### Garage (3)
 
 - [Garage (via Lineup)] 2026-12-07 — **GLITCH presents Stef Davidse** @ The Loft
   Lineup: Stef Davidse
@@ -113,12 +98,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2598089
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
-### Bass (6)
-
-- [Bass (via Lineup)] 2026-12-04 — **Bravo invites Dancekowski** @ Funkhaus Wien
-  Lineup: André Dancekowski, Tanja Turner, Felix Wolfs
-  https://ra.co/events/2593575
-  Grund: Artist 'Tanja Turner' bass-nahe Historie: Bass
+### Bass (5)
 
 - [Bass] 2026-12-05 — **Palazzo Festival** @ WUK
   Lineup: Elektro Guzzi, WaqWaq Kingdom, Catu Diosis, Fingers Of God
