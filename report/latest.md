@@ -1,24 +1,24 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-07T07:10:47.011723+00:00
+Stand: 2026-12-08T07:10:54.275408+00:00
 
 ## Bestätigte Dubstep-Events (2)
-
-- [DUBSTEP] 2026-12-07 — **BASST SCHO presents Dru** @ Loop
-  Lineup: IDENMIND, Rudolfode, Sequent
-  https://ra.co/events/2586324
-  Grund: RA-Genre-Tag des Events: Dubstep; Artist 'IDENMIND' hat 1x Dubstep in bisherigen RA-Gigs; Artist 'Rudolfode' hat 1x Dubstep in bisherigen RA-Gigs; Artist 'Sequent' hat 1x Dubstep in bisherigen RA-Gigs
 
 - [DUBSTEP] 2026-12-12 — **Contrast presents: Simula, Enei + Skantia (Dance Macabre)** @ Grelle Forelle
   Lineup: Simula, Enei, Skantia, EN:VY
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (14)
+- [DUBSTEP] 2027-02-06 — **sama recordings pres. s c h w e b e n** @ Club Lucia
+  Lineup: Jan Loup, yarx
+  https://ra.co/events/2564529
+  Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
+
+## Bass-nahe Events, nicht eindeutig Dubstep (13)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (3)
+### Drum & Bass (4)
 
 - [Drum & Bass] 2026-12-11 — **DYSTØPIA RAVE** @ Das Werk
   Lineup: (kein Lineup gelistet)
@@ -26,7 +26,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
 - [Drum & Bass] 2026-12-19 — **Drumworks presents Geostatic (Transparent Audio - AT)** @ Club Lucia
-  Lineup: (kein Lineup gelistet)
+  Lineup: Geostatic
   https://ra.co/events/2596803
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
@@ -35,24 +35,19 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2585333
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
-### Dub (2)
+- [Drum & Bass] 2027-01-30 — **Drum & Bassick pres. Tantrum Desire & Ekko & Sidetrack** @ Flex
+  Lineup: Tantrum Desire
+  https://ra.co/events/2603159
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
-- [Dub (via Lineup)] 2026-12-07 — **ALERT[A] x EXCESO** @ Club Lucia
-  Lineup: Eminelli, ninon.
-  https://ra.co/events/2586433
-  Grund: Artist 'ninon.' bass-nahe Historie: Dub
+### Dub (1)
 
 - [Dub] 2026-12-17 — **HEAVY LISTENING #5 Season Closing** @ Coco Bar Vienna
   Lineup: DJ Ebhardy, A_Phan
   https://ra.co/events/2593482
   Grund: RA-Genre-Tag(s) des Events bass-nah: Dub
 
-### Garage (3)
-
-- [Garage (via Lineup)] 2026-12-07 — **GLITCH presents Stef Davidse** @ The Loft
-  Lineup: Stef Davidse
-  https://ra.co/events/2576366
-  Grund: Artist 'Stef Davidse' bass-nahe Historie: Garage
+### Garage (2)
 
 - [Garage (via Lineup)] 2027-01-27 — **Klang909 with Benwal** @ PRST
   Lineup: Benwal

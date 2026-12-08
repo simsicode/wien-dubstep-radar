@@ -719,6 +719,13 @@
     ],
     "name": "Groove"
   },
+  "117691": {
+    "fetched_at": 1796713852,
+    "genres": [
+      "Drum & Bass"
+    ],
+    "name": "Geostatic"
+  },
   "117742": {
     "fetched_at": 1795331470,
     "genres": [
@@ -1394,6 +1401,21 @@
     ],
     "name": "DJ FERRARI"
   },
+  "133730": {
+    "fetched_at": 1796713853,
+    "genres": [
+      "Trance",
+      "Techno",
+      "Techno",
+      "Bass",
+      "Techno",
+      "Footwork",
+      "Bass",
+      "Footwork",
+      "Bass"
+    ],
+    "name": "Jan Loup"
+  },
   "133848": {
     "fetched_at": 1791222714,
     "genres": [
@@ -1791,6 +1813,13 @@
     "fetched_at": 1791222701,
     "genres": [],
     "name": "Rent (1)"
+  },
+  "145258": {
+    "fetched_at": 1796713853,
+    "genres": [
+      "Drum & Bass"
+    ],
+    "name": "Tantrum Desire"
   },
   "145301": {
     "fetched_at": 1792134809,
@@ -2705,6 +2734,11 @@
     ],
     "name": "JO TRAUNER"
   },
+  "160131": {
+    "fetched_at": 1796713851,
+    "genres": [],
+    "name": "Solo Isa"
+  },
   "160146": {
     "fetched_at": 1791222740,
     "genres": [
@@ -2842,6 +2876,11 @@
       "Techno"
     ],
     "name": "Melchiorr"
+  },
+  "162371": {
+    "fetched_at": 1796713851,
+    "genres": [],
+    "name": "Cardboard Lamb"
   },
   "162926": {
     "fetched_at": 1791616322,
@@ -3142,6 +3181,16 @@
     ],
     "name": "André (OF)"
   },
+  "174182": {
+    "fetched_at": 1796713852,
+    "genres": [
+      "Tech House",
+      "Minimal",
+      "Techno",
+      "House"
+    ],
+    "name": "Gibs (ID)"
+  },
   "174543": {
     "fetched_at": 1791357496,
     "genres": [
@@ -3187,6 +3236,13 @@
       "Techno"
     ],
     "name": "Naij"
+  },
+  "174947": {
+    "fetched_at": 1796713854,
+    "genres": [
+      "Progressive House"
+    ],
+    "name": "Niko Garcia"
   },
   "174963": {
     "fetched_at": 1791222752,
@@ -4349,6 +4405,13 @@
       "Electronica"
     ],
     "name": "Mykki Blanco"
+  },
+  "54116": {
+    "fetched_at": 1796713852,
+    "genres": [
+      "Trance"
+    ],
+    "name": "Andrew Rayel"
   },
   "56473": {
     "fetched_at": 1791270928,
