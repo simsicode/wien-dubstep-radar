@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-08T07:10:54.275408+00:00
+Stand: 2026-12-09T07:10:56.415216+00:00
 
 ## Bestätigte Dubstep-Events (2)
 
