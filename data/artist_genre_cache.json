@@ -379,6 +379,14 @@
     ],
     "name": "ORYMA"
   },
+  "108122": {
+    "fetched_at": 1796886648,
+    "genres": [
+      "House",
+      "Tech House"
+    ],
+    "name": "Dorian Mast"
+  },
   "108161": {
     "fetched_at": 1791222739,
     "genres": [
@@ -1311,6 +1319,13 @@
     ],
     "name": "presso"
   },
+  "131153": {
+    "fetched_at": 1796886647,
+    "genres": [
+      "Techno"
+    ],
+    "name": "KRETA"
+  },
   "131245": {
     "fetched_at": 1795418070,
     "genres": [
@@ -1430,6 +1445,14 @@
       "Bass"
     ],
     "name": "Jan Loup"
+  },
+  "133834": {
+    "fetched_at": 1796886649,
+    "genres": [
+      "House",
+      "Tech House"
+    ],
+    "name": "Alice (IT)"
   },
   "133848": {
     "fetched_at": 1791222714,
@@ -2413,6 +2436,14 @@
       "Techno"
     ],
     "name": "Lila Gold (2)"
+  },
+  "153635": {
+    "fetched_at": 1796886648,
+    "genres": [
+      "House",
+      "Tech House"
+    ],
+    "name": "Isi (1)"
   },
   "153947": {
     "fetched_at": 1791222746,
@@ -3756,6 +3787,14 @@
     ],
     "name": "Mavi Phoenix"
   },
+  "189157": {
+    "fetched_at": 1796886647,
+    "genres": [
+      "House",
+      "Tech House"
+    ],
+    "name": "Izy (AT)"
+  },
   "189365": {
     "fetched_at": 1791357492,
     "genres": [
@@ -3763,6 +3802,14 @@
       "Dembow"
     ],
     "name": "Yolo Taxi"
+  },
+  "189536": {
+    "fetched_at": 1796886647,
+    "genres": [
+      "House",
+      "Tech House"
+    ],
+    "name": "LUCA."
   },
   "189969": {
     "fetched_at": 1793949254,
@@ -4062,6 +4109,13 @@
       "Disco"
     ],
     "name": "Jakobin & Domino"
+  },
+  "31430": {
+    "fetched_at": 1796886645,
+    "genres": [
+      "House"
+    ],
+    "name": "Nigel Hayes"
   },
   "31525": {
     "fetched_at": 1791222720,
@@ -4419,6 +4473,14 @@
       "Techno"
     ],
     "name": "Reika"
+  },
+  "52944": {
+    "fetched_at": 1796886649,
+    "genres": [
+      "House",
+      "Tech House"
+    ],
+    "name": "Da Vid"
   },
   "53005": {
     "fetched_at": 1792221081,
@@ -5142,6 +5204,13 @@
     ],
     "name": "DJ Hyperdrive"
   },
+  "93282": {
+    "fetched_at": 1796886646,
+    "genres": [
+      "Techno"
+    ],
+    "name": "Kay Barton"
+  },
   "93292": {
     "fetched_at": 1791222701,
     "genres": [
@@ -5269,6 +5338,29 @@
       "Balearic"
     ],
     "name": "Ariane V"
+  },
+  "98743": {
+    "fetched_at": 1796886646,
+    "genres": [
+      "House",
+      "Tech House",
+      "Progressive House",
+      "House",
+      "House",
+      "Disco",
+      "Progressive House",
+      "House",
+      "Progressive House",
+      "House",
+      "House",
+      "Progressive House",
+      "House",
+      "Progressive House",
+      "House",
+      "Progressive House",
+      "House"
+    ],
+    "name": "The Trip"
   },
   "98916": {
     "fetched_at": 1791222715,

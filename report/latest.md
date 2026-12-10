@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-09T07:10:56.415216+00:00
+Stand: 2026-12-10T07:10:49.600700+00:00
 
 ## Bestätigte Dubstep-Events (2)
 
@@ -47,7 +47,12 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2593482
   Grund: RA-Genre-Tag(s) des Events bass-nah: Dub
 
-### Garage (2)
+### Garage (3)
+
+- [Garage (via Lineup)] 2026-12-18 — **PRST invites The Trip** @ PRST
+  Lineup: The Trip, Bambi-S, Lim Banda
+  https://ra.co/events/2604816
+  Grund: Artist 'Bambi-S' bass-nahe Historie: Garage
 
 - [Garage (via Lineup)] 2027-01-27 — **Klang909 with Benwal** @ PRST
   Lineup: Benwal
@@ -59,12 +64,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2579815
   Grund: Artist 'Supergloss' bass-nahe Historie: Garage
 
-### Breakbeat (3)
-
-- [Breakbeat (via Lineup)] 2026-12-08 — **VERKNALLT x TUFF** @ Club Exil
-  Lineup: A.N.I., DJ DRECKISCH, Naij, ORYMA, Serafin (AT), Sutter Cane
-  https://ra.co/events/2587047
-  Grund: Artist 'A.N.I.' bass-nahe Historie: Breakbeat
+### Breakbeat (2)
 
 - [Breakbeat (via Lineup)] 2026-12-11 — **Amore AG x VNV with Fafi Abdel Nour** @ FLUCC
   Lineup: Fafi Abdel Nour
