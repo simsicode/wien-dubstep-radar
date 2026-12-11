@@ -1,20 +1,25 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-10T07:10:49.600700+00:00
+Stand: 2026-12-11T07:10:49.007264+00:00
 
-## Bestätigte Dubstep-Events (2)
+## Bestätigte Dubstep-Events (3)
 
 - [DUBSTEP] 2026-12-12 — **Contrast presents: Simula, Enei + Skantia (Dance Macabre)** @ Grelle Forelle
   Lineup: Simula, Enei, Skantia, EN:VY
   https://ra.co/events/2585332
   Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
 
+- [DUBSTEP] 2026-12-31 — **INFRACT** @ Club Lucia
+  Lineup: Sequent
+  https://ra.co/events/2605989
+  Grund: Artist 'Sequent' hat 1x Dubstep in bisherigen RA-Gigs
+
 - [DUBSTEP] 2027-02-06 — **sama recordings pres. s c h w e b e n** @ Club Lucia
   Lineup: Jan Loup, yarx
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (13)
+## Bass-nahe Events, nicht eindeutig Dubstep (14)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -64,7 +69,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2579815
   Grund: Artist 'Supergloss' bass-nahe Historie: Garage
 
-### Breakbeat (2)
+### Breakbeat (3)
 
 - [Breakbeat (via Lineup)] 2026-12-11 — **Amore AG x VNV with Fafi Abdel Nour** @ FLUCC
   Lineup: Fafi Abdel Nour
@@ -74,6 +79,11 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 - [Breakbeat] 2026-12-12 — **4girls1deck x Lucia Fest** @ Club Lucia
   Lineup: (kein Lineup gelistet)
   https://ra.co/events/2598089
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
+
+- [Breakbeat] 2026-12-26 — **Patches** @ FLUCC
+  Lineup: dj ayran, Meander (1), Tursa
+  https://ra.co/events/2605475
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
 ### Bass (3)
