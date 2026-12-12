@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-11T07:10:49.007264+00:00
+Stand: 2026-12-12T07:10:57.982396+00:00
 
 ## Bestätigte Dubstep-Events (3)
 
@@ -19,16 +19,11 @@ Stand: 2026-12-11T07:10:49.007264+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (14)
+## Bass-nahe Events, nicht eindeutig Dubstep (13)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (4)
-
-- [Drum & Bass] 2026-12-11 — **DYSTØPIA RAVE** @ Das Werk
-  Lineup: (kein Lineup gelistet)
-  https://ra.co/events/2600799
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
+### Drum & Bass (3)
 
 - [Drum & Bass] 2026-12-19 — **Drumworks presents Geostatic (Transparent Audio - AT)** @ Club Lucia
   Lineup: Geostatic
@@ -71,11 +66,6 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 
 ### Breakbeat (3)
 
-- [Breakbeat (via Lineup)] 2026-12-11 — **Amore AG x VNV with Fafi Abdel Nour** @ FLUCC
-  Lineup: Fafi Abdel Nour
-  https://ra.co/events/2578113
-  Grund: Artist 'Fafi Abdel Nour' bass-nahe Historie: Breakbeat
-
 - [Breakbeat] 2026-12-12 — **4girls1deck x Lucia Fest** @ Club Lucia
   Lineup: (kein Lineup gelistet)
   https://ra.co/events/2598089
@@ -85,6 +75,11 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   Lineup: dj ayran, Meander (1), Tursa
   https://ra.co/events/2605475
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
+
+- [Breakbeat (via Lineup)] 2026-12-31 — **Ashida Park x Underworld NYE 2027** @ Opera Club
+  Lineup: acideplastique, Amblio, Antonia XM, Xavior™, CHAYA, esti, zey
+  https://ra.co/events/2597222
+  Grund: Artist 'Antonia XM' bass-nahe Historie: Breakbeat
 
 ### Bass (3)
 

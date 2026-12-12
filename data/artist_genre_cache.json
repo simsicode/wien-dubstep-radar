@@ -126,6 +126,16 @@
     ],
     "name": "Sabu!"
   },
+  "103380": {
+    "fetched_at": 1797059456,
+    "genres": [
+      "Breakbeat",
+      "Experimental",
+      "Club",
+      "Electronica"
+    ],
+    "name": "Antonia XM"
+  },
   "103401": {
     "fetched_at": 1794323164,
     "genres": [
@@ -1271,6 +1281,14 @@
     ],
     "name": "LiSSTN"
   },
+  "129913": {
+    "fetched_at": 1797059454,
+    "genres": [
+      "House",
+      "House"
+    ],
+    "name": "KIRSCH"
+  },
   "130464": {
     "fetched_at": 1791222707,
     "genres": [
@@ -1762,6 +1780,14 @@
     ],
     "name": "DJ Achim Feuervogel"
   },
+  "141788": {
+    "fetched_at": 1797059455,
+    "genres": [
+      "Club",
+      "Electronica"
+    ],
+    "name": "acideplastique"
+  },
   "141824": {
     "fetched_at": 1791357494,
     "genres": [
@@ -1816,6 +1842,14 @@
     "fetched_at": 1792048486,
     "genres": [],
     "name": "DJ Keshi"
+  },
+  "143938": {
+    "fetched_at": 1797059457,
+    "genres": [
+      "Club",
+      "Electronica"
+    ],
+    "name": "esti"
   },
   "144267": {
     "fetched_at": 1792221082,
@@ -3111,6 +3145,13 @@
     ],
     "name": "Andrea Ida"
   },
+  "169156": {
+    "fetched_at": 1797059454,
+    "genres": [
+      "House"
+    ],
+    "name": "Chris Ku"
+  },
   "169268": {
     "fetched_at": 1791222731,
     "genres": [],
@@ -3202,6 +3243,14 @@
       "House"
     ],
     "name": "Scheibenwischer"
+  },
+  "172910": {
+    "fetched_at": 1797059457,
+    "genres": [
+      "Club",
+      "Electronica"
+    ],
+    "name": "CHAYA"
   },
   "173107": {
     "fetched_at": 1794122008,
@@ -3333,6 +3382,15 @@
     ],
     "name": "Fredda"
   },
+  "176125": {
+    "fetched_at": 1797059453,
+    "genres": [
+      "House",
+      "House",
+      "Tech House"
+    ],
+    "name": "Monaco Marco"
+  },
   "176406": {
     "fetched_at": 1795849878,
     "genres": [
@@ -3440,6 +3498,13 @@
       "House"
     ],
     "name": "RED GROOVE SYSTEM"
+  },
+  "178947": {
+    "fetched_at": 1797059454,
+    "genres": [
+      "House"
+    ],
+    "name": "mariephi"
   },
   "179001": {
     "fetched_at": 1794554032,
@@ -3872,6 +3937,14 @@
     ],
     "name": "Jake-X"
   },
+  "190575": {
+    "fetched_at": 1797059457,
+    "genres": [
+      "Club",
+      "Electronica"
+    ],
+    "name": "Xavior™"
+  },
   "192068": {
     "fetched_at": 1795245055,
     "genres": [
@@ -4247,6 +4320,14 @@
       "Disco"
     ],
     "name": "Gerd Janson"
+  },
+  "37885": {
+    "fetched_at": 1797059456,
+    "genres": [
+      "Club",
+      "Electronica"
+    ],
+    "name": "Amblio"
   },
   "38005": {
     "fetched_at": 1791222741,
@@ -4650,6 +4731,19 @@
       "Techno"
     ],
     "name": "CED/Cedsh"
+  },
+  "62053": {
+    "fetched_at": 1797059455,
+    "genres": [
+      "House",
+      "Electro",
+      "House",
+      "Techno",
+      "House",
+      "House",
+      "Disco"
+    ],
+    "name": "Siggatunez"
   },
   "62119": {
     "fetched_at": 1794295267,
