@@ -1,13 +1,8 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-12T07:10:57.982396+00:00
+Stand: 2026-12-13T07:10:56.662774+00:00
 
-## Bestätigte Dubstep-Events (3)
-
-- [DUBSTEP] 2026-12-12 — **Contrast presents: Simula, Enei + Skantia (Dance Macabre)** @ Grelle Forelle
-  Lineup: Simula, Enei, Skantia, EN:VY
-  https://ra.co/events/2585332
-  Grund: Artist 'EN:VY' hat 1x Dubstep in bisherigen RA-Gigs
+## Bestätigte Dubstep-Events (2)
 
 - [DUBSTEP] 2026-12-31 — **INFRACT** @ Club Lucia
   Lineup: Sequent
@@ -40,12 +35,17 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2603159
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
-### Dub (1)
+### Dub (2)
 
 - [Dub] 2026-12-17 — **HEAVY LISTENING #5 Season Closing** @ Coco Bar Vienna
   Lineup: DJ Ebhardy, A_Phan
   https://ra.co/events/2593482
   Grund: RA-Genre-Tag(s) des Events bass-nah: Dub
+
+- [Dub (via Lineup)] 2027-01-22 — **ALERT[A]** @ FLUCC
+  Lineup: Isabel Soto, Eminelli, ninon., PAUNA, VOLTMARIE
+  https://ra.co/events/2599446
+  Grund: Artist 'ninon.' bass-nahe Historie: Dub
 
 ### Garage (3)
 
@@ -64,12 +64,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2579815
   Grund: Artist 'Supergloss' bass-nahe Historie: Garage
 
-### Breakbeat (3)
-
-- [Breakbeat] 2026-12-12 — **4girls1deck x Lucia Fest** @ Club Lucia
-  Lineup: (kein Lineup gelistet)
-  https://ra.co/events/2598089
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
+### Breakbeat (2)
 
 - [Breakbeat] 2026-12-26 — **Patches** @ FLUCC
   Lineup: dj ayran, Meander (1), Tursa
@@ -83,11 +78,6 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 
 ### Bass (3)
 
-- [Bass] 2026-12-12 — **CIVIC: Pressure** @ FLUCC
-  Lineup: LUZZT, BLUDHOUND
-  https://ra.co/events/2586156
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
-
 - [Bass (via Lineup)] 2026-12-18 — **Acidic Juice x NOTYOURORDINARY - Live** @ Kramladen
   Lineup: Acidic Juice
   https://ra.co/events/2575633
@@ -97,4 +87,9 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   Lineup: Ambient Animal, Tanja Turner
   https://ra.co/events/2564517
   Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
+
+- [Bass (via Lineup)] 2027-01-01 — **New Years Rave** @ Das Werk
+  Lineup: Arman Shadow, Trugbild, Joey (2), DJ Wolle, WO.IZZY, Kandy, Feli Nightingale, KRISTUS, pinklotion, Qaoz, LUZZT
+  https://ra.co/events/2607632
+  Grund: Artist 'Kandy' bass-nahe Historie: Bass
 

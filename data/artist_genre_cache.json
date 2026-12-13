@@ -325,6 +325,16 @@
     ],
     "name": "Purrdition"
   },
+  "107191": {
+    "fetched_at": 1797145856,
+    "genres": [
+      "Techno",
+      "Techno",
+      "Techno",
+      "Techno"
+    ],
+    "name": "Isabel Soto"
+  },
   "107473": {
     "fetched_at": 1791222742,
     "genres": [
@@ -1917,6 +1927,13 @@
       "Footwork"
     ],
     "name": "yarx"
+  },
+  "145927": {
+    "fetched_at": 1797145856,
+    "genres": [
+      "Techno"
+    ],
+    "name": "Feli Nightingale"
   },
   "146034": {
     "fetched_at": 1792134806,
@@ -3755,6 +3772,15 @@
       "Techno"
     ],
     "name": "DYMINIX"
+  },
+  "185470": {
+    "fetched_at": 1797145855,
+    "genres": [
+      "Techno",
+      "Bass",
+      "Techno"
+    ],
+    "name": "Kandy"
   },
   "185969": {
     "fetched_at": 1791222738,
