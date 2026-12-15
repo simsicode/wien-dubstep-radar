@@ -615,6 +615,11 @@
     ],
     "name": "URBANIST"
   },
+  "111615": {
+    "fetched_at": 1797318655,
+    "genres": [],
+    "name": "Mischa Beton"
+  },
   "111676": {
     "fetched_at": 1791222705,
     "genres": [
@@ -930,6 +935,11 @@
       "Techno"
     ],
     "name": "Thommy Coconut"
+  },
+  "121163": {
+    "fetched_at": 1797318655,
+    "genres": [],
+    "name": "Gydah"
   },
   "121355": {
     "fetched_at": 1792480486,
@@ -1425,6 +1435,13 @@
       "Techno"
     ],
     "name": "The Jakob Sister"
+  },
+  "132105": {
+    "fetched_at": 1797318653,
+    "genres": [
+      "House"
+    ],
+    "name": "SUE (AT)"
   },
   "132239": {
     "fetched_at": 1791222748,
@@ -3290,6 +3307,14 @@
     ],
     "name": "RUV3N"
   },
+  "170104": {
+    "fetched_at": 1797318654,
+    "genres": [
+      "Trance",
+      "Techno"
+    ],
+    "name": "Mücke"
+  },
   "170138": {
     "fetched_at": 1792480494,
     "genres": [
@@ -3847,6 +3872,14 @@
       "Minimal Techno"
     ],
     "name": "DIAS"
+  },
+  "183010": {
+    "fetched_at": 1797318653,
+    "genres": [
+      "Trance",
+      "Techno"
+    ],
+    "name": "N.D."
   },
   "183284": {
     "fetched_at": 1793344890,
@@ -5280,10 +5313,35 @@
     ],
     "name": "Authentically Plastic"
   },
+  "83115": {
+    "fetched_at": 1797318654,
+    "genres": [
+      "Techno",
+      "Electro",
+      "Techno",
+      "Techno",
+      "Electro",
+      "Acid",
+      "Techno",
+      "House",
+      "Techno",
+      "Techno",
+      "Techno",
+      "House"
+    ],
+    "name": "GiGi FM"
+  },
   "83199": {
     "fetched_at": 1792221080,
     "genres": [],
     "name": "Misonica"
+  },
+  "83418": {
+    "fetched_at": 1797318652,
+    "genres": [
+      "House"
+    ],
+    "name": "Vitess"
   },
   "83447": {
     "fetched_at": 1791443931,
