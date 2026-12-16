@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-15T07:10:55.692603+00:00
+Stand: 2026-12-16T07:10:59.537634+00:00
 
 ## Bestätigte Dubstep-Events (3)
 
@@ -19,7 +19,7 @@ Stand: 2026-12-15T07:10:55.692603+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (16)
+## Bass-nahe Events, nicht eindeutig Dubstep (18)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -57,12 +57,17 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2599446
   Grund: Artist 'ninon.' bass-nahe Historie: Dub
 
-### Garage (4)
+### Garage (5)
 
 - [Garage (via Lineup)] 2026-12-18 — **PRST invites The Trip** @ PRST
   Lineup: The Trip, Bambi-S, Lim Banda
   https://ra.co/events/2604816
   Grund: Artist 'Bambi-S' bass-nahe Historie: Garage
+
+- [Garage/UK Funky (via Lineup)] 2026-12-19 — **15 YRS <>< with MALUGI** @ Grelle Forelle
+  Lineup: MALUGI, Vivienna, ASCHENBRENNER
+  https://ra.co/events/2609598
+  Grund: Artist 'Vivienna' bass-nahe Historie: Garage, UK Funky
 
 - [Garage (via Lineup)] 2027-01-27 — **Klang909 with Benwal** @ PRST
   Lineup: Benwal
@@ -96,7 +101,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2607623
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
-### Bass (3)
+### Bass (4)
 
 - [Bass (via Lineup)] 2026-12-18 — **Acidic Juice x NOTYOURORDINARY - Live** @ Kramladen
   Lineup: Acidic Juice
@@ -106,6 +111,11 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 - [Bass] 2026-12-19 — **sama recordings pres. s c h w e b e n** @ Celeste
   Lineup: Ambient Animal, Tanja Turner
   https://ra.co/events/2564517
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
+
+- [Bass] 2026-12-19 — **BLVZE pres. ANTI SPACE TOUR** @ Tagada
+  Lineup: Yunis, Azaleh, SUCCUBUS
+  https://ra.co/events/2609858
   Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
 
 - [Bass (via Lineup)] 2027-01-01 — **New Years Rave** @ Das Werk
