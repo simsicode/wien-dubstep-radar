@@ -241,6 +241,13 @@
     ],
     "name": "Kamafaka"
   },
+  "104644": {
+    "fetched_at": 1797491162,
+    "genres": [
+      "House"
+    ],
+    "name": "Seba Kayan"
+  },
   "104712": {
     "fetched_at": 1797405058,
     "genres": [
@@ -905,6 +912,13 @@
     "fetched_at": 1792912312,
     "genres": [],
     "name": "Cancel"
+  },
+  "12010": {
+    "fetched_at": 1797491162,
+    "genres": [
+      "House"
+    ],
+    "name": "Florian Scheibein"
   },
   "120403": {
     "fetched_at": 1791222704,
@@ -5538,6 +5552,11 @@
       "Techno"
     ],
     "name": "Annika Stein"
+  },
+  "89530": {
+    "fetched_at": 1797491161,
+    "genres": [],
+    "name": "Rumi de Baires"
   },
   "90078": {
     "fetched_at": 1792221085,

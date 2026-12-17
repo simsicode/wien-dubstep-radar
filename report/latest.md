@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-16T07:10:59.537634+00:00
+Stand: 2026-12-17T07:06:02.946996+00:00
 
 ## Bestätigte Dubstep-Events (3)
 
@@ -114,7 +114,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
 
 - [Bass] 2026-12-19 — **BLVZE pres. ANTI SPACE TOUR** @ Tagada
-  Lineup: Yunis, Azaleh, SUCCUBUS
+  Lineup: Azaleh
   https://ra.co/events/2609858
   Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
 
