@@ -1,8 +1,8 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-17T07:06:02.946996+00:00
+Stand: 2026-12-18T07:05:57.103356+00:00
 
-## Bestätigte Dubstep-Events (3)
+## Bestätigte Dubstep-Events (4)
 
 - [DUBSTEP] 2026-12-31 — **INFRACT** @ Club Lucia
   Lineup: Sequent
@@ -14,12 +14,17 @@ Stand: 2026-12-17T07:06:02.946996+00:00
   https://ra.co/events/2607817
   Grund: Artist 'SKALAH (UK)' hat 1x Dubstep in bisherigen RA-Gigs
 
+- [DUBSTEP] 2027-01-22 — **Funkloch Charged 003** @ Club Lucia
+  Lineup: MEIOSISS
+  https://ra.co/events/2611444
+  Grund: RA-Genre-Tag des Events: Dubstep
+
 - [DUBSTEP] 2027-02-06 — **sama recordings pres. s c h w e b e n** @ Club Lucia
   Lineup: Jan Loup, yarx
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (18)
+## Bass-nahe Events, nicht eindeutig Dubstep (17)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -45,12 +50,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2603159
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
-### Dub (2)
-
-- [Dub] 2026-12-17 — **HEAVY LISTENING #5 Season Closing** @ Coco Bar Vienna
-  Lineup: DJ Ebhardy, A_Phan
-  https://ra.co/events/2593482
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Dub
+### Dub (1)
 
 - [Dub (via Lineup)] 2027-01-22 — **ALERT[A]** @ FLUCC
   Lineup: Isabel Soto, Eminelli, ninon., PAUNA, VOLTMARIE

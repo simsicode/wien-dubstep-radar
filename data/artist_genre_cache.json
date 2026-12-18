@@ -1663,6 +1663,13 @@
     ],
     "name": "DJ Backstage"
   },
+  "137089": {
+    "fetched_at": 1797577555,
+    "genres": [
+      "House"
+    ],
+    "name": "NUNØ"
+  },
   "137298": {
     "fetched_at": 1794899575,
     "genres": [
@@ -2644,6 +2651,13 @@
       "Tech House"
     ],
     "name": "Isi (1)"
+  },
+  "153743": {
+    "fetched_at": 1797577556,
+    "genres": [
+      "House"
+    ],
+    "name": "Fritello Tonato"
   },
   "153947": {
     "fetched_at": 1791222746,
@@ -4273,6 +4287,16 @@
     "genres": [],
     "name": "AnD"
   },
+  "2169": {
+    "fetched_at": 1797577556,
+    "genres": [
+      "Disco",
+      "Pop",
+      "Techno",
+      "Ambient"
+    ],
+    "name": "Clark"
+  },
   "2265": {
     "fetched_at": 1791530522,
     "genres": [
@@ -4329,6 +4353,14 @@
       "House"
     ],
     "name": "Joyce Muniz"
+  },
+  "25171": {
+    "fetched_at": 1797577555,
+    "genres": [
+      "House",
+      "House"
+    ],
+    "name": "MIGU"
   },
   "25216": {
     "fetched_at": 1791222711,
@@ -4438,6 +4470,13 @@
       "House"
     ],
     "name": "Kirill Kirik"
+  },
+  "31799": {
+    "fetched_at": 1797577555,
+    "genres": [
+      "House"
+    ],
+    "name": "Franjazzco"
   },
   "3250": {
     "fetched_at": 1794899572,
@@ -5358,6 +5397,14 @@
       "Tech House"
     ],
     "name": "Memet Acuma"
+  },
+  "81571": {
+    "fetched_at": 1797577556,
+    "genres": [
+      "Techno",
+      "Techno"
+    ],
+    "name": "DLV"
   },
   "82540": {
     "fetched_at": 1794208876,
