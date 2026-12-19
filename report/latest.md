@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-18T07:05:57.103356+00:00
+Stand: 2026-12-19T07:05:53.638855+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -24,7 +24,7 @@ Stand: 2026-12-18T07:05:57.103356+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (17)
+## Bass-nahe Events, nicht eindeutig Dubstep (15)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -57,12 +57,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2599446
   Grund: Artist 'ninon.' bass-nahe Historie: Dub
 
-### Garage (5)
-
-- [Garage (via Lineup)] 2026-12-18 — **PRST invites The Trip** @ PRST
-  Lineup: The Trip, Bambi-S, Lim Banda
-  https://ra.co/events/2604816
-  Grund: Artist 'Bambi-S' bass-nahe Historie: Garage
+### Garage (4)
 
 - [Garage/UK Funky (via Lineup)] 2026-12-19 — **15 YRS <>< with MALUGI** @ Grelle Forelle
   Lineup: MALUGI, Vivienna, ASCHENBRENNER
@@ -101,12 +96,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2607623
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
-### Bass (4)
-
-- [Bass (via Lineup)] 2026-12-18 — **Acidic Juice x NOTYOURORDINARY - Live** @ Kramladen
-  Lineup: Acidic Juice
-  https://ra.co/events/2575633
-  Grund: Artist 'Acidic Juice' bass-nahe Historie: Bass
+### Bass (3)
 
 - [Bass] 2026-12-19 — **sama recordings pres. s c h w e b e n** @ Celeste
   Lineup: Ambient Animal, Tanja Turner
