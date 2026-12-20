@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-19T07:05:53.638855+00:00
+Stand: 2026-12-20T07:06:36.642570+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -24,16 +24,11 @@ Stand: 2026-12-19T07:05:53.638855+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (15)
+## Bass-nahe Events, nicht eindeutig Dubstep (11)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (4)
-
-- [Drum & Bass] 2026-12-19 — **Drumworks presents Geostatic (Transparent Audio - AT)** @ Club Lucia
-  Lineup: Geostatic
-  https://ra.co/events/2596803
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
+### Drum & Bass (3)
 
 - [Drum & Bass/Bass (via Lineup)] 2026-12-31 — **THE HIVE - NEW YEAR SPECIAL** @ Flex
   Lineup: Document One, Bassboy, Buzz
@@ -57,12 +52,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2599446
   Grund: Artist 'ninon.' bass-nahe Historie: Dub
 
-### Garage (4)
-
-- [Garage/UK Funky (via Lineup)] 2026-12-19 — **15 YRS <>< with MALUGI** @ Grelle Forelle
-  Lineup: MALUGI, Vivienna, ASCHENBRENNER
-  https://ra.co/events/2609598
-  Grund: Artist 'Vivienna' bass-nahe Historie: Garage, UK Funky
+### Garage (3)
 
 - [Garage (via Lineup)] 2027-01-27 — **Klang909 with Benwal** @ PRST
   Lineup: Benwal
@@ -96,17 +86,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2607623
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
-### Bass (3)
-
-- [Bass] 2026-12-19 — **sama recordings pres. s c h w e b e n** @ Celeste
-  Lineup: Ambient Animal, Tanja Turner
-  https://ra.co/events/2564517
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
-
-- [Bass] 2026-12-19 — **BLVZE pres. ANTI SPACE TOUR** @ Tagada
-  Lineup: Azaleh
-  https://ra.co/events/2609858
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Bass
+### Bass (1)
 
 - [Bass (via Lineup)] 2027-01-01 — **New Years Rave** @ Das Werk
   Lineup: Arman Shadow, Trugbild, Joey (2), DJ Wolle, WO.IZZY, Kandy, Feli Nightingale, KRISTUS, pinklotion, Qaoz, LUZZT
