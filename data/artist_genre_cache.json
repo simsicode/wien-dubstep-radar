@@ -809,6 +809,24 @@
     ],
     "name": "Geostatic"
   },
+  "117719": {
+    "fetched_at": 1797836755,
+    "genres": [
+      "Trance",
+      "Trance",
+      "Techno",
+      "House",
+      "Trance",
+      "Techno",
+      "Techno",
+      "House",
+      "Techno",
+      "House",
+      "Techno",
+      "House"
+    ],
+    "name": "Pegassi"
+  },
   "117742": {
     "fetched_at": 1795331470,
     "genres": [
@@ -2478,6 +2496,13 @@
     ],
     "name": "Mo the prophet"
   },
+  "151185": {
+    "fetched_at": 1797836753,
+    "genres": [
+      "House"
+    ],
+    "name": "Malek _"
+  },
   "151418": {
     "fetched_at": 1795849881,
     "genres": [],
@@ -3069,6 +3094,17 @@
       "Tech House"
     ],
     "name": "LAVO (2)"
+  },
+  "161104": {
+    "fetched_at": 1797836755,
+    "genres": [
+      "Techno",
+      "House",
+      "Techno",
+      "House",
+      "House"
+    ],
+    "name": "Femcat"
   },
   "161163": {
     "fetched_at": 1791222719,
@@ -4168,6 +4204,14 @@
     ],
     "name": "ADAM19"
   },
+  "190508": {
+    "fetched_at": 1797836753,
+    "genres": [
+      "Drum & Bass",
+      "Techno"
+    ],
+    "name": "Luminoise"
+  },
   "190513": {
     "fetched_at": 1793604041,
     "genres": [
@@ -4241,6 +4285,13 @@
       "Jungle"
     ],
     "name": "Enei"
+  },
+  "19577": {
+    "fetched_at": 1797836754,
+    "genres": [
+      "House"
+    ],
+    "name": "Weise"
   },
   "20063": {
     "fetched_at": 1791222731,
@@ -5206,6 +5257,13 @@
     ],
     "name": "Chicano"
   },
+  "69257": {
+    "fetched_at": 1797836754,
+    "genres": [
+      "House"
+    ],
+    "name": "Fabiano José"
+  },
   "69452": {
     "fetched_at": 1793430685,
     "genres": [
@@ -5858,6 +5916,13 @@
       "Tech House"
     ],
     "name": "Karotte"
+  },
+  "99266": {
+    "fetched_at": 1797836753,
+    "genres": [
+      "House"
+    ],
+    "name": "TSODOR"
   },
   "99356": {
     "fetched_at": 1794381196,

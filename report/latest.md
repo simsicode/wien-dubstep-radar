@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-20T07:06:36.642570+00:00
+Stand: 2026-12-21T07:05:55.614051+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -24,11 +24,16 @@ Stand: 2026-12-20T07:06:36.642570+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (11)
+## Bass-nahe Events, nicht eindeutig Dubstep (12)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (3)
+### Drum & Bass (4)
+
+- [Drum & Bass] 2026-12-31 — **Cosmic New Year - Secret Rave Marathon** @ TBA - Secret location
+  Lineup: Enoltra, Luminoise
+  https://ra.co/events/2613235
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
 - [Drum & Bass/Bass (via Lineup)] 2026-12-31 — **THE HIVE - NEW YEAR SPECIAL** @ Flex
   Lineup: Document One, Bassboy, Buzz
