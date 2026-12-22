@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-21T07:05:55.614051+00:00
+Stand: 2026-12-22T07:05:48.202989+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -15,23 +15,23 @@ Stand: 2026-12-21T07:05:55.614051+00:00
   Grund: Artist 'SKALAH (UK)' hat 1x Dubstep in bisherigen RA-Gigs
 
 - [DUBSTEP] 2027-01-22 — **Funkloch Charged 003** @ Club Lucia
-  Lineup: MEIOSISS
+  Lineup: MEIOSISS, konvolut
   https://ra.co/events/2611444
-  Grund: RA-Genre-Tag des Events: Dubstep
+  Grund: RA-Genre-Tag des Events: Dubstep; Artist 'konvolut' hat 1x Dubstep in bisherigen RA-Gigs
 
 - [DUBSTEP] 2027-02-06 — **sama recordings pres. s c h w e b e n** @ Club Lucia
   Lineup: Jan Loup, yarx
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (12)
+## Bass-nahe Events, nicht eindeutig Dubstep (13)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Drum & Bass (4)
+### Drum & Bass (5)
 
 - [Drum & Bass] 2026-12-31 — **Cosmic New Year - Secret Rave Marathon** @ TBA - Secret location
-  Lineup: Enoltra, Luminoise
+  Lineup: Enoltra, Luminoise, Philsbad, DJ Nicotinho
   https://ra.co/events/2613235
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
@@ -48,6 +48,11 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 - [Drum & Bass] 2027-01-30 — **Drum & Bassick pres. Tantrum Desire & Ekko & Sidetrack** @ Flex
   Lineup: Tantrum Desire
   https://ra.co/events/2603159
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
+
+- [Drum & Bass] 2027-02-20 — **Contrast 12th Anniversary: Hybrid Minds + Tempza** @ Grelle Forelle
+  Lineup: Hybrid Minds, Tempza
+  https://ra.co/events/2585334
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
 
 ### Dub (1)
@@ -77,7 +82,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 ### Breakbeat (3)
 
 - [Breakbeat] 2026-12-26 — **Patches** @ FLUCC
-  Lineup: dj ayran, Meander (1), Tursa
+  Lineup: dj ayran, Meander (1), Peter Spielmann, Tursa
   https://ra.co/events/2605475
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
