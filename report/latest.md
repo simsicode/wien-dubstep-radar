@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-22T07:05:48.202989+00:00
+Stand: 2026-12-23T07:05:55.522031+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -24,7 +24,7 @@ Stand: 2026-12-22T07:05:48.202989+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (13)
+## Bass-nahe Events, nicht eindeutig Dubstep (14)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -62,7 +62,12 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2599446
   Grund: Artist 'ninon.' bass-nahe Historie: Dub
 
-### Garage (3)
+### Garage (4)
+
+- [Garage] 2027-01-09 — **Wiener Wetter pres. STURMWARNUNG 2.0** @ Roter Bogen
+  Lineup: (kein Lineup gelistet)
+  https://ra.co/events/2614981
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Garage
 
 - [Garage (via Lineup)] 2027-01-27 — **Klang909 with Benwal** @ PRST
   Lineup: Benwal

@@ -3413,6 +3413,17 @@
     ],
     "name": "Chiara Valentina"
   },
+  "167533": {
+    "fetched_at": 1798009554,
+    "genres": [
+      "Techno",
+      "Techno",
+      "Ambient",
+      "Ambient",
+      "Electronica"
+    ],
+    "name": "Kat.lysa"
+  },
   "168486": {
     "fetched_at": 1792480492,
     "genres": [
@@ -4012,6 +4023,15 @@
     ],
     "name": "Mize Hetner"
   },
+  "182893": {
+    "fetched_at": 1798009554,
+    "genres": [
+      "Techno",
+      "Techno",
+      "House"
+    ],
+    "name": "Nilya"
+  },
   "182972": {
     "fetched_at": 1791222712,
     "genres": [
@@ -4047,6 +4067,15 @@
     "fetched_at": 1796627446,
     "genres": [],
     "name": "Frau Hofmann"
+  },
+  "184015": {
+    "fetched_at": 1798009554,
+    "genres": [
+      "Techno",
+      "Techno",
+      "Techno"
+    ],
+    "name": "RENIA"
   },
   "184361": {
     "fetched_at": 1792048485,
@@ -5454,6 +5483,18 @@
       "Techno"
     ],
     "name": "Fatima Hajji"
+  },
+  "75509": {
+    "fetched_at": 1798009555,
+    "genres": [
+      "Techno",
+      "House",
+      "Progressive House",
+      "Techno",
+      "House",
+      "Electro"
+    ],
+    "name": "Paquita Gordon"
   },
   "75878": {
     "fetched_at": 1793949255,
