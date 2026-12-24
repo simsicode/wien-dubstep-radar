@@ -1144,6 +1144,17 @@
     ],
     "name": "Mozey"
   },
+  "125112": {
+    "fetched_at": 1798095956,
+    "genres": [
+      "Drum & Bass",
+      "Jungle",
+      "Drum & Bass",
+      "Drum & Bass",
+      "Jungle"
+    ],
+    "name": "Alcemist"
+  },
   "125183": {
     "fetched_at": 1793604044,
     "genres": [
@@ -1638,6 +1649,24 @@
     "fetched_at": 1792739660,
     "genres": [],
     "name": "Lilosh"
+  },
+  "134197": {
+    "fetched_at": 1798095954,
+    "genres": [
+      "Trance",
+      "Techno",
+      "Techno",
+      "Techno",
+      "Techno",
+      "House",
+      "Techno",
+      "Trance",
+      "Techno",
+      "Techno",
+      "House",
+      "Techno"
+    ],
+    "name": "Vagabund"
   },
   "134744": {
     "fetched_at": 1791530523,
@@ -2381,6 +2410,21 @@
       "Tech House"
     ],
     "name": "Navid (2)"
+  },
+  "149280": {
+    "fetched_at": 1798095954,
+    "genres": [
+      "Techno",
+      "House",
+      "UK Funky",
+      "Trance",
+      "Pop",
+      "House",
+      "Tech House",
+      "Techno",
+      "House"
+    ],
+    "name": "Morgan Seatree"
   },
   "149329": {
     "fetched_at": 1792134805,
@@ -3473,6 +3517,14 @@
     ],
     "name": "Mücke"
   },
+  "170124": {
+    "fetched_at": 1798095955,
+    "genres": [
+      "Techno",
+      "Pop"
+    ],
+    "name": "Peter Puenktlich (2)"
+  },
   "170138": {
     "fetched_at": 1792480494,
     "genres": [
@@ -3522,6 +3574,14 @@
       "Techno"
     ],
     "name": "NYRA (DE)"
+  },
+  "171480": {
+    "fetched_at": 1798095956,
+    "genres": [
+      "Techno",
+      "Pop"
+    ],
+    "name": "hapuk"
   },
   "172429": {
     "fetched_at": 1791222734,
@@ -4315,6 +4375,14 @@
       "Electronica"
     ],
     "name": "Xavior™"
+  },
+  "190629": {
+    "fetched_at": 1798095954,
+    "genres": [
+      "Techno",
+      "House"
+    ],
+    "name": "KORKI"
   },
   "192068": {
     "fetched_at": 1795245055,
@@ -5749,6 +5817,16 @@
     ],
     "name": "vince"
   },
+  "85420": {
+    "fetched_at": 1798095955,
+    "genres": [
+      "Drum & Bass",
+      "Techno",
+      "Techno",
+      "Pop"
+    ],
+    "name": "FVLCRVM"
+  },
   "85688": {
     "fetched_at": 1797232255,
     "genres": [
@@ -5796,6 +5874,14 @@
       "House"
     ],
     "name": "BOHO"
+  },
+  "87467": {
+    "fetched_at": 1798095955,
+    "genres": [
+      "Techno",
+      "Pop"
+    ],
+    "name": "GFOTY"
   },
   "87469": {
     "fetched_at": 1795245055,

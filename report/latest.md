@@ -1,8 +1,8 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-23T07:05:55.522031+00:00
+Stand: 2026-12-24T07:05:56.947659+00:00
 
-## Bestätigte Dubstep-Events (4)
+## Bestätigte Dubstep-Events (5)
 
 - [DUBSTEP] 2026-12-31 — **INFRACT** @ Club Lucia
   Lineup: Sequent
@@ -14,6 +14,11 @@ Stand: 2026-12-23T07:05:55.522031+00:00
   https://ra.co/events/2607817
   Grund: Artist 'SKALAH (UK)' hat 1x Dubstep in bisherigen RA-Gigs
 
+- [DUBSTEP] 2027-01-16 — **HYPERTRASH x Rosarote Bar pres. GFOTY** @ Rote Bar - Volkstheater
+  Lineup: GFOTY, FVLCRVM, Antonia XM, yarx, Peter Puenktlich (2), hapuk
+  https://ra.co/events/2616324
+  Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
+
 - [DUBSTEP] 2027-01-22 — **Funkloch Charged 003** @ Club Lucia
   Lineup: MEIOSISS, konvolut
   https://ra.co/events/2611444
@@ -24,9 +29,16 @@ Stand: 2026-12-23T07:05:55.522031+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (14)
+## Bass-nahe Events, nicht eindeutig Dubstep (16)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
+
+### Jungle (1)
+
+- [Jungle/Drum & Bass] 2027-02-13 — **LOCKED IN TOUR with Alcemist (360• RAVE)** @ Culture Clubhouse
+  Lineup: Alcemist
+  https://ra.co/events/2616211
+  Grund: RA-Genre-Tag(s) des Events bass-nah: Jungle, Drum & Bass
 
 ### Drum & Bass (5)
 
@@ -83,6 +95,13 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   Lineup: MCR-T, GEN97, Who is ela¿, BRX (2), Paul Mile, Aleta, COLD ASS ICE, Mischkonsum
   https://ra.co/events/2607960
   Grund: Artist 'MCR-T' bass-nahe Historie: Garage, Bass
+
+### UK Funky (1)
+
+- [UK Funky (via Lineup)] 2027-01-09 — **KLANG909 with Morgan Seatree + Vagabund** @ Grelle Forelle
+  Lineup: Morgan Seatree, Vagabund, WO.IZZY, KORKI
+  https://ra.co/events/2616189
+  Grund: Artist 'Morgan Seatree' bass-nahe Historie: UK Funky
 
 ### Breakbeat (3)
 
