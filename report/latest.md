@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-24T07:05:56.947659+00:00
+Stand: 2026-12-25T07:05:50.459721+00:00
 
 ## Bestätigte Dubstep-Events (5)
 
@@ -35,7 +35,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 
 ### Jungle (1)
 
-- [Jungle/Drum & Bass] 2027-02-13 — **LOCKED IN TOUR with Alcemist (360• RAVE)** @ Culture Clubhouse
+- [Jungle/Drum & Bass] 2027-02-13 — **LOCKED IN TOUR with Alcemist (360• RAVE)(HOOKED X DILATION)** @ Culture Clubhouse
   Lineup: Alcemist
   https://ra.co/events/2616211
   Grund: RA-Genre-Tag(s) des Events bass-nah: Jungle, Drum & Bass
