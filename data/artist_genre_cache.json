@@ -105,6 +105,13 @@
     ],
     "name": "Afem Syko"
   },
+  "102868": {
+    "fetched_at": 1798355150,
+    "genres": [
+      "Techno"
+    ],
+    "name": "Dominique Lamee"
+  },
   "102948": {
     "fetched_at": 1795849880,
     "genres": [
@@ -594,6 +601,18 @@
       "Ghetto Tech"
     ],
     "name": "Linko"
+  },
+  "110747": {
+    "fetched_at": 1798355150,
+    "genres": [
+      "Techno",
+      "Techno",
+      "Trance",
+      "Techno",
+      "Techno",
+      "Techno"
+    ],
+    "name": "EDNA"
   },
   "110832": {
     "fetched_at": 1791357500,
@@ -3346,6 +3365,14 @@
     ],
     "name": "Amar Priganica"
   },
+  "164995": {
+    "fetched_at": 1798355150,
+    "genres": [
+      "Techno",
+      "Downtempo"
+    ],
+    "name": "Vanessa Sa"
+  },
   "16502": {
     "fetched_at": 1795677085,
     "genres": [
@@ -3588,6 +3615,14 @@
     ],
     "name": "hapuk"
   },
+  "171482": {
+    "fetched_at": 1798355148,
+    "genres": [
+      "Techno",
+      "Downtempo"
+    ],
+    "name": "Djane Stone"
+  },
   "172429": {
     "fetched_at": 1791222734,
     "genres": [
@@ -3771,6 +3806,14 @@
       "Techno"
     ],
     "name": "Ibu600"
+  },
+  "177012": {
+    "fetched_at": 1798355149,
+    "genres": [
+      "Techno",
+      "Downtempo"
+    ],
+    "name": "kolobok"
   },
   "177041": {
     "fetched_at": 1791357499,
@@ -6139,6 +6182,18 @@
       "Balearic"
     ],
     "name": "Ariane V"
+  },
+  "97957": {
+    "fetched_at": 1798355149,
+    "genres": [
+      "Trance",
+      "Techno",
+      "Techno",
+      "Downtempo",
+      "Drum & Bass",
+      "Jungle"
+    ],
+    "name": "Bass"
   },
   "98743": {
     "fetched_at": 1796886646,

@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-26T07:05:51.564067+00:00
+Stand: 2026-12-27T07:05:50.993840+00:00
 
 ## Bestätigte Dubstep-Events (5)
 
@@ -29,11 +29,21 @@ Stand: 2026-12-26T07:05:51.564067+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (16)
+## Bass-nahe Events, nicht eindeutig Dubstep (17)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
-### Jungle (1)
+### Jungle (3)
+
+- [Jungle/Drum & Bass (via Lineup)] 2026-12-31 — **Saturnalia - Magika NYE - Welcome to Circtopia** @ Motorenwerk
+  Lineup: Djane Stone, Bass, kolobok, Patrik Pagan, Vanessa Sa, Lim Banda
+  https://ra.co/events/2617771
+  Grund: Artist 'Bass' bass-nahe Historie: Jungle, Drum & Bass
+
+- [Jungle/Drum & Bass (via Lineup)] 2027-01-01 — **Saturnalia - Magika NYE - Welcome to Circtopia** @ Motorenwerk
+  Lineup: Djane Stone, Bass, kolobok, Patrik Pagan, Vanessa Sa, Lim Banda
+  https://ra.co/events/2617774
+  Grund: Artist 'Bass' bass-nahe Historie: Jungle, Drum & Bass
 
 - [Jungle/Drum & Bass] 2027-02-13 — **LOCKED IN TOUR with Alcemist (360• RAVE)(HOOKED X DILATION)** @ Culture Clubhouse
   Lineup: Alcemist
@@ -103,12 +113,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2616189
   Grund: Artist 'Morgan Seatree' bass-nahe Historie: UK Funky
 
-### Breakbeat (3)
-
-- [Breakbeat] 2026-12-26 — **Patches** @ FLUCC
-  Lineup: dj ayran, Meander (1), Peter Spielmann, Tursa
-  https://ra.co/events/2605475
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
+### Breakbeat (2)
 
 - [Breakbeat (via Lineup)] 2026-12-31 — **Ashida Park x Underworld NYE 2027** @ Opera Club
   Lineup: acideplastique, Amblio, Antonia XM, Xavior™, CHAYA, esti, zey
