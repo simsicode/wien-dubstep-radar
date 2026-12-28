@@ -1,11 +1,11 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-27T07:05:50.993840+00:00
+Stand: 2026-12-28T07:05:57.046676+00:00
 
 ## Bestätigte Dubstep-Events (5)
 
 - [DUBSTEP] 2026-12-31 — **INFRACT** @ Club Lucia
-  Lineup: Sequent
+  Lineup: Sequent, MEIOSISS
   https://ra.co/events/2605989
   Grund: Artist 'Sequent' hat 1x Dubstep in bisherigen RA-Gigs
 
@@ -29,7 +29,7 @@ Stand: 2026-12-27T07:05:50.993840+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (17)
+## Bass-nahe Events, nicht eindeutig Dubstep (18)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -125,10 +125,15 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2607623
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
-### Bass (1)
+### Bass (2)
 
 - [Bass (via Lineup)] 2027-01-01 — **New Years Rave** @ Das Werk
   Lineup: Arman Shadow, Trugbild, Joey (2), DJ Wolle, WO.IZZY, Kandy, Feli Nightingale, KRISTUS, pinklotion, Qaoz, LUZZT
   https://ra.co/events/2607632
   Grund: Artist 'Kandy' bass-nahe Historie: Bass
+
+- [Bass (via Lineup)] 2027-01-15 — **PANZERSCHOKOLADE #35** @ FLUCC
+  Lineup: Mister Bellini, Donation
+  https://ra.co/events/2618105
+  Grund: Artist 'Mister Bellini' bass-nahe Historie: Bass
 
