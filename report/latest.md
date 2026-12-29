@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-28T07:05:57.046676+00:00
+Stand: 2026-12-29T07:05:59.071470+00:00
 
 ## Bestätigte Dubstep-Events (5)
 
@@ -52,7 +52,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
 
 ### Drum & Bass (5)
 
-- [Drum & Bass] 2026-12-31 — **Cosmic New Year - Secret Rave Marathon** @ TBA - Secret location
+- [Drum & Bass] 2026-12-31 — **Cosmic New Year - Secret Rave Marathon** @ TBA - Vienna
   Lineup: Enoltra, Luminoise, Philsbad, DJ Nicotinho
   https://ra.co/events/2613235
   Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
