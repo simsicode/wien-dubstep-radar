@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-29T07:05:59.071470+00:00
+Stand: 2026-12-30T07:05:54.799332+00:00
 
 ## Bestätigte Dubstep-Events (5)
 
@@ -29,9 +29,16 @@ Stand: 2026-12-29T07:05:59.071470+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (18)
+## Bass-nahe Events, nicht eindeutig Dubstep (19)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
+
+### Grime (1)
+
+- [Grime (via Lineup)] 2027-01-05 — **Rauhnacht** @ Club Lucia
+  Lineup: yves, মm., zey
+  https://ra.co/events/2619602
+  Grund: Artist 'মm.' bass-nahe Historie: Grime
 
 ### Jungle (3)
 
