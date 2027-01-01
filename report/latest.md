@@ -1,13 +1,8 @@
 # Wien Dubstep Radar
 
-Stand: 2026-12-31T07:06:34.162988+00:00
+Stand: 2027-01-01T07:05:55.409717+00:00
 
-## Bestätigte Dubstep-Events (5)
-
-- [DUBSTEP] 2026-12-31 — **INFRACT** @ Club Lucia
-  Lineup: Sequent, MEIOSISS
-  https://ra.co/events/2605989
-  Grund: Artist 'Sequent' hat 1x Dubstep in bisherigen RA-Gigs
+## Bestätigte Dubstep-Events (4)
 
 - [DUBSTEP] 2027-01-08 — **PARK IT HERE** @ PRST
   Lineup: SKALAH (UK), Co Bra, CHERCHES, KEEO.FM, Paul Mile
@@ -29,7 +24,7 @@ Stand: 2026-12-31T07:06:34.162988+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (19)
+## Bass-nahe Events, nicht eindeutig Dubstep (15)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -40,12 +35,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2619602
   Grund: Artist 'মm.' bass-nahe Historie: Grime
 
-### Jungle (3)
-
-- [Jungle/Drum & Bass (via Lineup)] 2026-12-31 — **Saturnalia - Magika NYE - Welcome to Circtopia** @ Motorenwerk
-  Lineup: Djane Stone, Bass, kolobok, Patrik Pagan, Vanessa Sa, Lim Banda
-  https://ra.co/events/2617771
-  Grund: Artist 'Bass' bass-nahe Historie: Jungle, Drum & Bass
+### Jungle (2)
 
 - [Jungle/Drum & Bass (via Lineup)] 2027-01-01 — **Saturnalia - Magika NYE - Welcome to Circtopia** @ Motorenwerk
   Lineup: Djane Stone, Bass, kolobok, Patrik Pagan, Vanessa Sa, Lim Banda
@@ -57,17 +47,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2616211
   Grund: RA-Genre-Tag(s) des Events bass-nah: Jungle, Drum & Bass
 
-### Drum & Bass (5)
-
-- [Drum & Bass] 2026-12-31 — **Cosmic New Year - Secret Rave Marathon** @ TBA - Vienna
-  Lineup: Enoltra, Luminoise, Philsbad, DJ Nicotinho
-  https://ra.co/events/2613235
-  Grund: RA-Genre-Tag(s) des Events bass-nah: Drum & Bass
-
-- [Drum & Bass/Bass (via Lineup)] 2026-12-31 — **THE HIVE - NEW YEAR SPECIAL** @ Flex
-  Lineup: Document One, Bassboy, Buzz
-  https://ra.co/events/2607784
-  Grund: Artist 'Document One' bass-nahe Historie: Drum & Bass, Bass
+### Drum & Bass (3)
 
 - [Drum & Bass] 2027-01-16 — **Contrast presents: The Return Of Noisia** @ Grelle Forelle
   Lineup: Noisia
@@ -120,12 +100,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2616189
   Grund: Artist 'Morgan Seatree' bass-nahe Historie: UK Funky
 
-### Breakbeat (2)
-
-- [Breakbeat (via Lineup)] 2026-12-31 — **Ashida Park x Underworld NYE 2027** @ Opera Club
-  Lineup: acideplastique, Amblio, Antonia XM, Xavior™, CHAYA, esti, zey
-  https://ra.co/events/2597222
-  Grund: Artist 'Antonia XM' bass-nahe Historie: Breakbeat
+### Breakbeat (1)
 
 - [Breakbeat] 2027-01-09 — **LESBEN WRESTLEN ARM X OCCUPY THE GAZE** @ Funkhaus Wien
   Lineup: DJ Lucy Bakanal, anxxxious_t, Malounadou
