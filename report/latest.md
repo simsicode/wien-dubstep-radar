@@ -1,6 +1,6 @@
 # Wien Dubstep Radar
 
-Stand: 2027-01-01T07:05:55.409717+00:00
+Stand: 2027-01-02T07:05:59.192594+00:00
 
 ## Bestätigte Dubstep-Events (4)
 
@@ -24,7 +24,7 @@ Stand: 2027-01-01T07:05:55.409717+00:00
   https://ra.co/events/2564529
   Grund: Artist 'yarx' hat 1x Dubstep in bisherigen RA-Gigs
 
-## Bass-nahe Events, nicht eindeutig Dubstep (15)
+## Bass-nahe Events, nicht eindeutig Dubstep (13)
 
 Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (ohne Event-Tag: häufigstes Genre in der Lineup-Historie).
 
@@ -35,12 +35,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2619602
   Grund: Artist 'মm.' bass-nahe Historie: Grime
 
-### Jungle (2)
-
-- [Jungle/Drum & Bass (via Lineup)] 2027-01-01 — **Saturnalia - Magika NYE - Welcome to Circtopia** @ Motorenwerk
-  Lineup: Djane Stone, Bass, kolobok, Patrik Pagan, Vanessa Sa, Lim Banda
-  https://ra.co/events/2617774
-  Grund: Artist 'Bass' bass-nahe Historie: Jungle, Drum & Bass
+### Jungle (1)
 
 - [Jungle/Drum & Bass] 2027-02-13 — **LOCKED IN TOUR with Alcemist (360• RAVE)(HOOKED X DILATION)** @ Culture Clubhouse
   Lineup: Alcemist
@@ -107,12 +102,7 @@ Gruppiert nach dem bass-nahen RA-Genre, mit dem das Event ausgeschrieben ist (oh
   https://ra.co/events/2607623
   Grund: RA-Genre-Tag(s) des Events bass-nah: Breakbeat
 
-### Bass (2)
-
-- [Bass (via Lineup)] 2027-01-01 — **New Years Rave** @ Das Werk
-  Lineup: Arman Shadow, Trugbild, Joey (2), DJ Wolle, WO.IZZY, Kandy, Feli Nightingale, KRISTUS, pinklotion, Qaoz, LUZZT
-  https://ra.co/events/2607632
-  Grund: Artist 'Kandy' bass-nahe Historie: Bass
+### Bass (1)
 
 - [Bass (via Lineup)] 2027-01-15 — **PANZERSCHOKOLADE #35** @ FLUCC
   Lineup: Mister Bellini, Donation
